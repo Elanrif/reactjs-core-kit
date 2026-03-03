@@ -1,4 +1,11 @@
 import BackHome from "@/components/back-home";
+import { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "React Core Kit - Penser en React",
+  description:
+    "Apprenez à penser en React avec notre guide interactif. Découvrez les concepts clés de React, tels que les composants, les props, et l'état, à travers des exemples pratiques et des explications claires.",
+};
 
 export default function QuickStartLayout({
   children,

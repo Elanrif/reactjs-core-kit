@@ -1,4 +1,11 @@
 import BackHome from "@/components/back-home";
+import { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "React Core Kit - Guide de démarrage rapide",
+  description:
+    "Bienvenue dans le guide de démarrage rapide de React Core Kit. Suivez les étapes pour découvrir les fonctionnalités clés de notre application et apprendre à utiliser React efficacement.",
+};
 
 export default function QuickStartLayout({
   children,
