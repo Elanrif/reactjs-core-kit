@@ -1,3 +1,42 @@
+# React Core Kit
+
+## Objectif du projet
+
+Ce projet est une démonstration conçue pour aider les développeurs à démarrer rapidement avec React. Il sert de point de départ pour apprendre les concepts fondamentaux de React, tels que les composants, les états, et les props, tout en explorant des exemples pratiques.
+
+## Liens utiles
+
+- [Apprendre React](https://fr.react.dev/learn)
+- [Penser en React](https://fr.react.dev/learn/thinking-in-react)
+
+## Structure du projet
+
+Le projet est organisé en plusieurs étapes, chacune illustrant un concept clé de React. Vous pouvez naviguer entre les étapes pour explorer les fonctionnalités et les bonnes pratiques.
+
+## Prérequis
+
+- Node.js installé
+- Gestionnaire de paquets (npm ou yarn)
+
+## Installation
+
+1. Clonez ce dépôt :
+   ```bash
+   git clone <url-du-repo>
+   ```
+2. Installez les dépendances :
+   ```bash
+   npm install
+   ```
+3. Lancez le projet :
+   ```bash
+   npm run dev
+   ```
+
+## Contribution
+
+Les contributions sont les bienvenues ! N'hésitez pas à ouvrir une issue ou une pull request pour améliorer ce projet.
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
