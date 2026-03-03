@@ -5,7 +5,7 @@ const user = {
   poste: "Software Engineer",
   email: "el-anrif.sb@hotmail.com",
   imageUrl:
-    "https://fastly.picsum.photos/id/41/1280/805.jpg?hmac=W9CWeYdlZisqEfhjuODl83T3lCXAqjUZrOe9iMFPYmI",
+    "/profile.png",
   imageSize: 100,
 };
 
