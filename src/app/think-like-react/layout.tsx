@@ -1,0 +1,22 @@
+import BackHome from "@/components/back-home";
+
+export default function QuickStartLayout({
+  children,
+}: {
+  children: React.ReactNode;
+}) {
+  return (
+    <div
+      className="bg-linear-to-br from-blue-500 to-purple-600 font-sans
+     text-slate-800 flex flex-col items-center justify-center min-h-screen space-y-8 p-8"
+    >
+      <BackHome />
+      <h1 className="text-5xl uppercase text-white font-extrabold tracking-wide drop-shadow-lg">
+        🧠Penser en React
+      </h1>
+      <div className="w-full flex justify-center max-w-5xl py-12 bg-white rounded-xl shadow-2xl p-8">
+        {children}
+      </div>
+    </div>
+  );
+}

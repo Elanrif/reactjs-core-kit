@@ -1,3 +1,5 @@
+import BackHome from "@/components/back-home";
+
 export default function QuickStartLayout({
   children,
 }: {
@@ -5,19 +7,21 @@ export default function QuickStartLayout({
 }) {
   return (
     <div
-          className="bg-linear-to-r min-h-screen from-blue-50 to-blue-100 text-slate-800 flex flex-col items-center
-         justify-center space-y-8 p-6"
-        >
-          <h1 className="text-4xl text-blue-900 font-extrabold tracking-wide drop-shadow-md">
-            Quick Start
-          </h1>
-          <p className="text-lg text-blue-700 max-w-xl text-center">
-            Bienvenue dans le guide de démarrage rapide. Suivez les étapes
-            ci-dessous pour explorer les fonctionnalités de notre application.
-          </p>
-          <div className="w-full flex justify-center max-w-4xl py-16 bg-white rounded-lg shadow-lg p-6">
-            {children}
-          </div>
-        </div>
+      className="bg-linear-to-br from-blue-500 to-purple-600 font-sans
+     text-slate-800 flex flex-col items-center justify-center min-h-screen space-y-8 p-8"
+    >
+      <BackHome />
+      <h1 className="text-5xl text-orange-300 font-extrabold tracking-wide drop-shadow-lg">
+        🚀 Quick Start Guide
+      </h1>
+      <p className="text-xl text-white max-w-2xl text-center leading-relaxed">
+        Bienvenue dans le guide de démarrage rapide. Suivez les étapes
+        ci-dessous pour explorer les fonctionnalités de notre application et
+        apprendre à utiliser React efficacement.
+      </p>
+      <div className="w-full flex justify-center max-w-5xl py-12 bg-white rounded-xl shadow-2xl p-8">
+        {children}
+      </div>
+    </div>
   );
 }

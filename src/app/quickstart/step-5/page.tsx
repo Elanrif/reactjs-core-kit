@@ -1,41 +1,29 @@
 import MyButtonState from "@/components/quick-start/my-button-state";
+import Link from "next/link";
 
-/*
- * Les composants React sont des fonctions qui retournent du JSX.
- * JSX (une syntaxe qui ressemble à du HTML mais qui est en réalité du JavaScript).
- * Les composants React doivent obligatoirement commencer par une majuscule.
- * Ils peuvent être imbriqués les uns dans les autres pour créer des interfaces complexes.
- */
 export default function Step5() {
-
   return (
     <>
-      <div
-        className="bg-slate-100 w-full max-w-2xl p-8 space-y-6 border-2
-       border-gray-300 rounded-lg"
-      >
-        <h1 className="text-2xl font-bold text-green-600">
-          ✅ Bienvenue à l&apos;étape 5 de votre parcours !
+      <div className="bg-linear-to-br from-blue-50 via-white to-blue-100 w-full max-w-3xl p-10 space-y-8 border-2 border-blue-300 rounded-2xl shadow-xl">
+        <h1 className="text-3xl font-extrabold text-blue-700 text-center">
+          ✅ Bienvenue à l&apos;étape 5 de votre parcours React !
         </h1>
         <div className="space-x-4 space-y-2.5">
           <h1>❌ État non partagé asynchrone</h1>
-          {/* les buttons partagent le même état, donc ils sont synchronisés */}
           <MyButtonState />
           <MyButtonState />
         </div>
-        <div className="mt-4 flex justify-between">
-          <a
-            href="/quickstart/step-4"
-            className="text-blue-500 hover:underline"
-          >
-            ← Précédent
-          </a>
-          <a
-            href="/quickstart/step-6"
-            className="text-blue-500 hover:underline"
-          >
-            Suivant →
-          </a>
+        <div className="mt-6 flex justify-between">
+          <Link href="/quickstart/step-4">
+            <button className="px-4 py-2 text-white bg-red-500 rounded-full shadow-md hover:bg-red-600 focus:outline-none focus:ring-2 focus:ring-red-400">
+              ← Précédent
+            </button>
+          </Link>
+          <Link href="/quickstart/step-6">
+            <button className="px-4 py-2 text-white bg-blue-500 rounded-full shadow-md hover:bg-blue-600 focus:outline-none focus:ring-2 focus:ring-blue-400">
+              Suivant →
+            </button>
+          </Link>
         </div>
       </div>
     </>
